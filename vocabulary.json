@@ -1,0 +1,1419 @@
+{
+  "metadata": {
+    "title": "Festival Vocabulary",
+    "source": "User-provided vocabulary list",
+    "entry_count": 100,
+    "exercise_limit_per_word": 2,
+    "structure": [
+      "word",
+      "meaning",
+      "examples",
+      "forms",
+      "phrases_and_collocations",
+      "exercises"
+    ],
+    "translation_policy": "Chinese meaning is shown on demand; examples are bilingual."
+  },
+  "vocabulary": [
+    {
+      "word": "lantern",
+      "meaning": "a light inside a container, often made of paper or glass",
+      "examples": [
+        {
+          "en": "We learned about lantern in class.",
+          "zh": "我们在课堂上学习了“lantern”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "灯笼；提灯"
+    },
+    {
+      "word": "carnival",
+      "meaning": "a public festival with music, dancing and activities",
+      "examples": [
+        {
+          "en": "We learned about carnival in class.",
+          "zh": "我们在课堂上学习了“carnival”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "狂欢节"
+    },
+    {
+      "word": "costume",
+      "meaning": "clothes worn to look like someone or something",
+      "examples": [
+        {
+          "en": "We learned about costume in class.",
+          "zh": "我们在课堂上学习了“costume”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "服装；戏服"
+    },
+    {
+      "word": "dress up",
+      "meaning": "to wear special or unusual clothes",
+      "examples": [
+        {
+          "en": "We learned about dress up in class.",
+          "zh": "我们在课堂上学习了“dress up”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "盛装打扮；装扮"
+    },
+    {
+      "word": "march",
+      "meaning": "to walk together in a group in a formal way",
+      "examples": [
+        {
+          "en": "We learned about march in class.",
+          "zh": "我们在课堂上学习了“march”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "行进； march；游行"
+    },
+    {
+      "word": "congratulation",
+      "meaning": "something you say to show you are pleased about someone's success",
+      "examples": [
+        {
+          "en": "We learned about congratulation in class.",
+          "zh": "我们在课堂上学习了“congratulation”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "祝贺；恭喜"
+    },
+    {
+      "word": "congratulate",
+      "meaning": "to tell someone that you are pleased about their success",
+      "examples": [
+        {
+          "en": "We learned about congratulate in class.",
+          "zh": "我们在课堂上学习了“congratulate”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "向……道贺"
+    },
+    {
+      "word": "riddle",
+      "meaning": "a question or statement that is difficult to understand and has a clever answer",
+      "examples": [
+        {
+          "en": "We learned about riddle in class.",
+          "zh": "我们在课堂上学习了“riddle”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "谜语；谜"
+    },
+    {
+      "word": "ceremony",
+      "meaning": "a formal event held on a special occasion",
+      "examples": [
+        {
+          "en": "We learned about ceremony in class.",
+          "zh": "我们在课堂上学习了“ceremony”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "典礼；仪式"
+    },
+    {
+      "word": "samba",
+      "meaning": "a lively Brazilian dance and type of music",
+      "examples": [
+        {
+          "en": "We learned about samba in class.",
+          "zh": "我们在课堂上学习了“samba”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "桑巴舞；桑巴音乐"
+    },
+    {
+      "word": "make-up",
+      "meaning": "coloured substances used on the face to change or improve its appearance",
+      "examples": [
+        {
+          "en": "We learned about make-up in class.",
+          "zh": "我们在课堂上学习了“make-up”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "化妆品；化妆"
+    },
+    {
+      "word": "after all",
+      "meaning": "used to say that something is true despite what was said before",
+      "examples": [
+        {
+          "en": "We learned about after all in class.",
+          "zh": "我们在课堂上学习了“after all”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "毕竟；终究"
+    },
+    {
+      "word": "range",
+      "meaning": "the limits between which something can vary",
+      "examples": [
+        {
+          "en": "We learned about range in class.",
+          "zh": "我们在课堂上学习了“range”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "范围；变化幅度"
+    },
+    {
+      "word": "range from ... to ...",
+      "meaning": "to include different things from one amount or type to another",
+      "examples": [
+        {
+          "en": "We learned about range from ... to ... in class.",
+          "zh": "我们在课堂上学习了“range from ... to ...”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "范围从……到……"
+    },
+    {
+      "word": "origin",
+      "meaning": "the place or situation where something begins",
+      "examples": [
+        {
+          "en": "We learned about origin in class.",
+          "zh": "我们在课堂上学习了“origin”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "起源；出身"
+    },
+    {
+      "word": "religion",
+      "meaning": "belief in and worship of a god or gods",
+      "examples": [
+        {
+          "en": "We learned about religion in class.",
+          "zh": "我们在课堂上学习了“religion”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "宗教"
+    },
+    {
+      "word": "religious",
+      "meaning": "connected with religion",
+      "examples": [
+        {
+          "en": "We learned about religious in class.",
+          "zh": "我们在课堂上学习了“religious”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "宗教的；虔诚的"
+    },
+    {
+      "word": "figure",
+      "meaning": "a person, number, shape or symbol",
+      "examples": [
+        {
+          "en": "We learned about figure in class.",
+          "zh": "我们在课堂上学习了“figure”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "人物；数字；身影"
+    },
+    {
+      "word": "charm",
+      "meaning": "the quality of being attractive or pleasing",
+      "examples": [
+        {
+          "en": "We learned about charm in class.",
+          "zh": "我们在课堂上学习了“charm”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "魅力；吸引力"
+    },
+    {
+      "word": "joy",
+      "meaning": "a feeling of great happiness",
+      "examples": [
+        {
+          "en": "We learned about joy in class.",
+          "zh": "我们在课堂上学习了“joy”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "喜悦；快乐"
+    },
+    {
+      "word": "joyful",
+      "meaning": "feeling or showing great happiness",
+      "examples": [
+        {
+          "en": "We learned about joyful in class.",
+          "zh": "我们在课堂上学习了“joyful”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "欢乐的；高兴的"
+    },
+    {
+      "word": "gratitude",
+      "meaning": "the feeling of being thankful",
+      "examples": [
+        {
+          "en": "We learned about gratitude in class.",
+          "zh": "我们在课堂上学习了“gratitude”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "感激；感谢"
+    },
+    {
+      "word": "harvest",
+      "meaning": "the time or act of collecting crops",
+      "examples": [
+        {
+          "en": "We learned about harvest in class.",
+          "zh": "我们在课堂上学习了“harvest”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "收获；收成"
+    },
+    {
+      "word": "agricultural",
+      "meaning": "connected with farming",
+      "examples": [
+        {
+          "en": "We learned about agricultural in class.",
+          "zh": "我们在课堂上学习了“agricultural”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "农业的"
+    },
+    {
+      "word": "agriculture",
+      "meaning": "the practice of farming",
+      "examples": [
+        {
+          "en": "We learned about agriculture in class.",
+          "zh": "我们在课堂上学习了“agriculture”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "农业"
+    },
+    {
+      "word": "crop",
+      "meaning": "a plant grown by farmers for food or other use",
+      "examples": [
+        {
+          "en": "We learned about crop in class.",
+          "zh": "我们在课堂上学习了“crop”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "庄稼；作物"
+    },
+    {
+      "word": "gather",
+      "meaning": "to come together or bring things together",
+      "examples": [
+        {
+          "en": "We learned about gather in class.",
+          "zh": "我们在课堂上学习了“gather”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "聚集；集合；收集"
+    },
+    {
+      "word": "grateful",
+      "meaning": "feeling or showing thanks",
+      "examples": [
+        {
+          "en": "We learned about grateful in class.",
+          "zh": "我们在课堂上学习了“grateful”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "感激的；感谢的"
+    },
+    {
+      "word": "feature",
+      "meaning": "to include or show something as an important part",
+      "examples": [
+        {
+          "en": "We learned about feature in class.",
+          "zh": "我们在课堂上学习了“feature”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "以……为特色；特征"
+    },
+    {
+      "word": "decorate",
+      "meaning": "to make something look more attractive by adding things",
+      "examples": [
+        {
+          "en": "We learned about decorate in class.",
+          "zh": "我们在课堂上学习了“decorate”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "装饰；装潢"
+    },
+    {
+      "word": "church",
+      "meaning": "a building where Christians worship",
+      "examples": [
+        {
+          "en": "We learned about church in class.",
+          "zh": "我们在课堂上学习了“church”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "教堂"
+    },
+    {
+      "word": "significant",
+      "meaning": "important or large enough to be noticed",
+      "examples": [
+        {
+          "en": "We learned about significant in class.",
+          "zh": "我们在课堂上学习了“significant”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "有重大意义的；显著的"
+    },
+    {
+      "word": "fade",
+      "meaning": "to become less bright, strong or clear",
+      "examples": [
+        {
+          "en": "We learned about fade in class.",
+          "zh": "我们在课堂上学习了“fade”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "逐渐变淡；褪色"
+    },
+    {
+      "word": "fade away",
+      "meaning": "to gradually disappear or become weaker",
+      "examples": [
+        {
+          "en": "We learned about fade away in class.",
+          "zh": "我们在课堂上学习了“fade away”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "逐渐消失；渐弱"
+    },
+    {
+      "word": "typical",
+      "meaning": "having the usual qualities of a particular person or thing",
+      "examples": [
+        {
+          "en": "We learned about typical in class.",
+          "zh": "我们在课堂上学习了“typical”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "典型的；有代表性的"
+    },
+    {
+      "word": "firecracker",
+      "meaning": "a small explosive device that makes a loud noise",
+      "examples": [
+        {
+          "en": "We learned about firecracker in class.",
+          "zh": "我们在课堂上学习了“firecracker”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "鞭炮"
+    },
+    {
+      "word": "evil",
+      "meaning": "morally bad or harmful",
+      "examples": [
+        {
+          "en": "We learned about evil in class.",
+          "zh": "我们在课堂上学习了“evil”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "邪恶的；有害的"
+    },
+    {
+      "word": "in spite of",
+      "meaning": "without being affected by; despite",
+      "examples": [
+        {
+          "en": "We learned about in spite of in class.",
+          "zh": "我们在课堂上学习了“in spite of”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "尽管；不管"
+    },
+    {
+      "word": "commercial",
+      "meaning": "connected with buying and selling goods or services",
+      "examples": [
+        {
+          "en": "We learned about commercial in class.",
+          "zh": "我们在课堂上学习了“commercial”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "商业的；商务的"
+    },
+    {
+      "word": "commercialise",
+      "meaning": "to make something mainly concerned with making money",
+      "examples": [
+        {
+          "en": "We learned about commercialise in class.",
+          "zh": "我们在课堂上学习了“commercialise”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "使商业化"
+    },
+    {
+      "word": "commercialisation",
+      "meaning": "the process of making something mainly concerned with making money",
+      "examples": [
+        {
+          "en": "We learned about commercialisation in class.",
+          "zh": "我们在课堂上学习了“commercialisation”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "商业化"
+    },
+    {
+      "word": "take advantage of",
+      "meaning": "to use a situation or person to get a benefit, sometimes unfairly",
+      "examples": [
+        {
+          "en": "We learned about take advantage of in class.",
+          "zh": "我们在课堂上学习了“take advantage of”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "利用；占……的便宜"
+    },
+    {
+      "word": "medium",
+      "meaning": "a way or means of communicating or doing something",
+      "examples": [
+        {
+          "en": "We learned about medium in class.",
+          "zh": "我们在课堂上学习了“medium”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "媒介；手段；中等的"
+    },
+    {
+      "word": "the media",
+      "meaning": "newspapers, television, radio and other ways of sharing news",
+      "examples": [
+        {
+          "en": "We learned about the media in class.",
+          "zh": "我们在课堂上学习了“the media”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "大众传媒；媒体"
+    },
+    {
+      "word": "reflect",
+      "meaning": "to show, express or think carefully about something",
+      "examples": [
+        {
+          "en": "We learned about reflect in class.",
+          "zh": "我们在课堂上学习了“reflect”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "反映；思考"
+    },
+    {
+      "word": "belief",
+      "meaning": "a feeling that something is true or real",
+      "examples": [
+        {
+          "en": "We learned about belief in class.",
+          "zh": "我们在课堂上学习了“belief”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "信仰；相信"
+    },
+    {
+      "word": "faith",
+      "meaning": "strong belief or trust in someone or something",
+      "examples": [
+        {
+          "en": "We learned about faith in class.",
+          "zh": "我们在课堂上学习了“faith”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "信念；信任；宗教信仰"
+    },
+    {
+      "word": "occasion",
+      "meaning": "a particular time or event",
+      "examples": [
+        {
+          "en": "We learned about occasion in class.",
+          "zh": "我们在课堂上学习了“occasion”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "场合；时刻"
+    },
+    {
+      "word": "have sth. in common",
+      "meaning": "to share the same features, interests or experiences",
+      "examples": [
+        {
+          "en": "We learned about have sth. in common in class.",
+          "zh": "我们在课堂上学习了“have sth. in common”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "有共同之处"
+    },
+    {
+      "word": "atmosphere",
+      "meaning": "the feeling or mood in a place",
+      "examples": [
+        {
+          "en": "We learned about atmosphere in class.",
+          "zh": "我们在课堂上学习了“atmosphere”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "气氛；氛围"
+    },
+    {
+      "word": "lunar",
+      "meaning": "connected with the moon",
+      "examples": [
+        {
+          "en": "We learned about lunar in class.",
+          "zh": "我们在课堂上学习了“lunar”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "月球的；阴历的"
+    },
+    {
+      "word": "eve",
+      "meaning": "the day or evening before an important event",
+      "examples": [
+        {
+          "en": "We learned about eve in class.",
+          "zh": "我们在课堂上学习了“eve”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "前夕；前夜"
+    },
+    {
+      "word": "envelope",
+      "meaning": "a flat paper container used for a letter",
+      "examples": [
+        {
+          "en": "We learned about envelope in class.",
+          "zh": "我们在课堂上学习了“envelope”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "信封"
+    },
+    {
+      "word": "Christmas carol",
+      "meaning": "a traditional song sung at Christmas",
+      "examples": [
+        {
+          "en": "We learned about Christmas carol in class.",
+          "zh": "我们在课堂上学习了“Christmas carol”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "圣诞颂歌"
+    },
+    {
+      "word": "merry",
+      "meaning": "happy and cheerful",
+      "examples": [
+        {
+          "en": "We learned about merry in class.",
+          "zh": "我们在课堂上学习了“merry”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "愉快的；欢乐的"
+    },
+    {
+      "word": "Merry Christmas!",
+      "meaning": "a greeting used at Christmas",
+      "examples": [
+        {
+          "en": "We learned about Merry Christmas! in class.",
+          "zh": "我们在课堂上学习了“Merry Christmas!”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "圣诞快乐！"
+    },
+    {
+      "word": "pumpkin",
+      "meaning": "a large, round, orange vegetable",
+      "examples": [
+        {
+          "en": "We learned about pumpkin in class.",
+          "zh": "我们在课堂上学习了“pumpkin”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "南瓜"
+    },
+    {
+      "word": "pudding",
+      "meaning": "a sweet dish, often eaten after a meal",
+      "examples": [
+        {
+          "en": "We learned about pudding in class.",
+          "zh": "我们在课堂上学习了“pudding”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "布丁；甜点"
+    },
+    {
+      "word": "mashed potatoes",
+      "meaning": "potatoes that have been boiled and crushed",
+      "examples": [
+        {
+          "en": "We learned about mashed potatoes in class.",
+          "zh": "我们在课堂上学习了“mashed potatoes”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "土豆泥"
+    },
+    {
+      "word": "roast",
+      "meaning": "to cook food in an oven or over a fire",
+      "examples": [
+        {
+          "en": "We learned about roast in class.",
+          "zh": "我们在课堂上学习了“roast”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "烤；焙"
+    },
+    {
+      "word": "turkey",
+      "meaning": "a large bird often eaten at special meals",
+      "examples": [
+        {
+          "en": "We learned about turkey in class.",
+          "zh": "我们在课堂上学习了“turkey”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "火鸡"
+    },
+    {
+      "word": "roast turkey",
+      "meaning": "a turkey cooked in an oven",
+      "examples": [
+        {
+          "en": "We learned about roast turkey in class.",
+          "zh": "我们在课堂上学习了“roast turkey”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "烤火鸡"
+    },
+    {
+      "word": "pleased",
+      "meaning": "happy or satisfied with something",
+      "examples": [
+        {
+          "en": "We learned about pleased in class.",
+          "zh": "我们在课堂上学习了“pleased”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "高兴的；满意的"
+    },
+    {
+      "word": "firework",
+      "meaning": "a device that explodes in the sky with bright colours",
+      "examples": [
+        {
+          "en": "We learned about firework in class.",
+          "zh": "我们在课堂上学习了“firework”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "烟花；焰火"
+    },
+    {
+      "word": "frank",
+      "meaning": "honest and direct in what you say",
+      "examples": [
+        {
+          "en": "We learned about frank in class.",
+          "zh": "我们在课堂上学习了“frank”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "坦率的；直率的"
+    },
+    {
+      "word": "to be frank",
+      "meaning": "used before saying something honestly and directly",
+      "examples": [
+        {
+          "en": "We learned about to be frank in class.",
+          "zh": "我们在课堂上学习了“to be frank”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "坦白说；老实说"
+    },
+    {
+      "word": "go off",
+      "meaning": "to explode or make a sudden loud noise; to start ringing",
+      "examples": [
+        {
+          "en": "We learned about go off in class.",
+          "zh": "我们在课堂上学习了“go off”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "爆炸；响起"
+    },
+    {
+      "word": "except for",
+      "meaning": "not including; apart from",
+      "examples": [
+        {
+          "en": "We learned about except for in class.",
+          "zh": "我们在课堂上学习了“except for”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "除……之外"
+    },
+    {
+      "word": "inner",
+      "meaning": "inside or near the centre of something",
+      "examples": [
+        {
+          "en": "We learned about inner in class.",
+          "zh": "我们在课堂上学习了“inner”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "内部的；里面的"
+    },
+    {
+      "word": "autonomous",
+      "meaning": "able to govern itself or make its own decisions",
+      "examples": [
+        {
+          "en": "We learned about autonomous in class.",
+          "zh": "我们在课堂上学习了“autonomous”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "自治的"
+    },
+    {
+      "word": "region",
+      "meaning": "a large area of a country or the world",
+      "examples": [
+        {
+          "en": "We learned about region in class.",
+          "zh": "我们在课堂上学习了“region”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "地区；区域"
+    },
+    {
+      "word": "represent",
+      "meaning": "to speak or act for someone or to stand for something",
+      "examples": [
+        {
+          "en": "We learned about represent in class.",
+          "zh": "我们在课堂上学习了“represent”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "代表；象征"
+    },
+    {
+      "word": "wrestling",
+      "meaning": "a sport in which two people try to defeat each other by holding and throwing",
+      "examples": [
+        {
+          "en": "We learned about wrestling in class.",
+          "zh": "我们在课堂上学习了“wrestling”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "摔跤（运动）"
+    },
+    {
+      "word": "wrestle",
+      "meaning": "to fight or struggle by holding and pushing someone",
+      "examples": [
+        {
+          "en": "We learned about wrestle in class.",
+          "zh": "我们在课堂上学习了“wrestle”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "摔跤；奋力对付"
+    },
+    {
+      "word": "wrestler",
+      "meaning": "a person who takes part in wrestling",
+      "examples": [
+        {
+          "en": "We learned about wrestler in class.",
+          "zh": "我们在课堂上学习了“wrestler”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "摔跤手"
+    },
+    {
+      "word": "archery",
+      "meaning": "the sport of shooting arrows with a bow",
+      "examples": [
+        {
+          "en": "We learned about archery in class.",
+          "zh": "我们在课堂上学习了“archery”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "射箭（运动）"
+    },
+    {
+      "word": "set off",
+      "meaning": "to begin a journey; to cause something to start or explode",
+      "examples": [
+        {
+          "en": "We learned about set off in class.",
+          "zh": "我们在课堂上学习了“set off”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "出发；引爆；使……开始"
+    },
+    {
+      "word": "fancy",
+      "meaning": "to want or like something; decorative or unusual",
+      "examples": [
+        {
+          "en": "We learned about fancy in class.",
+          "zh": "我们在课堂上学习了“fancy”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "想要；喜欢；花哨的"
+    },
+    {
+      "word": "robe",
+      "meaning": "a long, loose piece of clothing",
+      "examples": [
+        {
+          "en": "We learned about robe in class.",
+          "zh": "我们在课堂上学习了“robe”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "长袍；礼 robe"
+    },
+    {
+      "word": "eagle",
+      "meaning": "a large bird of prey",
+      "examples": [
+        {
+          "en": "We learned about eagle in class.",
+          "zh": "我们在课堂上学习了“eagle”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "鹰"
+    },
+    {
+      "word": "grace",
+      "meaning": "smoothness and beauty of movement or manner",
+      "examples": [
+        {
+          "en": "We learned about grace in class.",
+          "zh": "我们在课堂上学习了“grace”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "优美；优雅"
+    },
+    {
+      "word": "absolutely",
+      "meaning": "completely or certainly",
+      "examples": [
+        {
+          "en": "We learned about absolutely in class.",
+          "zh": "我们在课堂上学习了“absolutely”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "绝对地；完全地"
+    },
+    {
+      "word": "moment",
+      "meaning": "a very short period of time",
+      "examples": [
+        {
+          "en": "We learned about moment in class.",
+          "zh": "我们在课堂上学习了“moment”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "片刻；瞬间"
+    },
+    {
+      "word": "tent",
+      "meaning": "a portable shelter made of cloth",
+      "examples": [
+        {
+          "en": "We learned about tent in class.",
+          "zh": "我们在课堂上学习了“tent”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "帐篷"
+    },
+    {
+      "word": "pot",
+      "meaning": "a deep round container used for cooking or storing things",
+      "examples": [
+        {
+          "en": "We learned about pot in class.",
+          "zh": "我们在课堂上学习了“pot”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "锅；罐"
+    },
+    {
+      "word": "brief",
+      "meaning": "short in time or length",
+      "examples": [
+        {
+          "en": "We learned about brief in class.",
+          "zh": "我们在课堂上学习了“brief”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "简短的；短暂的"
+    },
+    {
+      "word": "branch",
+      "meaning": "a part of a tree growing from the trunk; a division of an organization",
+      "examples": [
+        {
+          "en": "We learned about branch in class.",
+          "zh": "我们在课堂上学习了“branch”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "树枝；分支"
+    },
+    {
+      "word": "wedding",
+      "meaning": "a ceremony in which two people get married",
+      "examples": [
+        {
+          "en": "We learned about wedding in class.",
+          "zh": "我们在课堂上学习了“wedding”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "婚礼"
+    },
+    {
+      "word": "clap",
+      "meaning": "to hit your hands together to make a sound",
+      "examples": [
+        {
+          "en": "We learned about clap in class.",
+          "zh": "我们在课堂上学习了“clap”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "鼓掌；拍手"
+    },
+    {
+      "word": "respect",
+      "meaning": "to admire someone and treat them politely",
+      "examples": [
+        {
+          "en": "We learned about respect in class.",
+          "zh": "我们在课堂上学习了“respect”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "尊重；尊敬"
+    },
+    {
+      "word": "horrible",
+      "meaning": "very unpleasant or frightening",
+      "examples": [
+        {
+          "en": "We learned about horrible in class.",
+          "zh": "我们在课堂上学习了“horrible”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "令人震惊的；可怕的"
+    },
+    {
+      "word": "Coming of Age Day",
+      "meaning": "a Japanese national holiday celebrating young people reaching adulthood",
+      "examples": [
+        {
+          "en": "We learned about Coming of Age Day in class.",
+          "zh": "我们在课堂上学习了“Coming of Age Day”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "成人节（日本）"
+    },
+    {
+      "word": "Rio",
+      "meaning": "a city in Brazil, commonly called Rio de Janeiro",
+      "examples": [
+        {
+          "en": "We learned about Rio in class.",
+          "zh": "我们在课堂上学习了“Rio”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "里约（热内卢）"
+    },
+    {
+      "word": "Carla",
+      "meaning": "a person's name",
+      "examples": [
+        {
+          "en": "We learned about Carla in class.",
+          "zh": "我们在课堂上学习了“Carla”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "卡拉（人名）"
+    },
+    {
+      "word": "Halloween",
+      "meaning": "a holiday on October 31, often celebrated with costumes",
+      "examples": [
+        {
+          "en": "We learned about Halloween in class.",
+          "zh": "我们在课堂上学习了“Halloween”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "万圣节前夕"
+    },
+    {
+      "word": "Thanksgiving Day",
+      "meaning": "a holiday for giving thanks, especially in the United States and Canada",
+      "examples": [
+        {
+          "en": "We learned about Thanksgiving Day in class.",
+          "zh": "我们在课堂上学习了“Thanksgiving Day”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "感恩节"
+    },
+    {
+      "word": "La Tomatina",
+      "meaning": "a festival in Buñol, Spain, known for a tomato-throwing event",
+      "examples": [
+        {
+          "en": "We learned about La Tomatina in class.",
+          "zh": "我们在课堂上学习了“La Tomatina”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "番茄节"
+    },
+    {
+      "word": "Bunol",
+      "meaning": "a town in Spain where La Tomatina is held",
+      "examples": [
+        {
+          "en": "We learned about Bunol in class.",
+          "zh": "我们在课堂上学习了“Bunol”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "布尼奥尔（西班牙地名）"
+    },
+    {
+      "word": "the Naadam Festival",
+      "meaning": "a traditional Mongolian festival featuring sports and celebrations",
+      "examples": [
+        {
+          "en": "We learned about the Naadam Festival in class.",
+          "zh": "我们在课堂上学习了“the Naadam Festival”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "那达慕大会"
+    },
+    {
+      "word": "Inner Mongolia Autonomous Region",
+      "meaning": "an autonomous region in northern China",
+      "examples": [
+        {
+          "en": "We learned about Inner Mongolia Autonomous Region in class.",
+          "zh": "我们在课堂上学习了“Inner Mongolia Autonomous Region”这个词。"
+        }
+      ],
+      "forms": [],
+      "phrases_and_collocations": [],
+      "exercises": [],
+      "meaning_translation": "内蒙古自治区"
+    }
+  ]
+}
